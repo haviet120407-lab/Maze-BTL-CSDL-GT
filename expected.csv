@@ -1,0 +1,14 @@
+case,steps
+sample,5
+near,1
+blocked,-1
+cycle,4
+maze10_0,18
+maze10_1,18
+maze10_2,20
+maze30_0,58
+maze30_1,58
+maze30_2,58
+maze50_0,100
+maze50_1,104
+maze50_2,102
